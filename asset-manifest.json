@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/bakery_landing_page/static/css/main.3ef83665.css",
+    "main.js": "/bakery_landing_page/static/js/main.c51f6b07.js",
+    "static/js/453.edcfb20f.chunk.js": "/bakery_landing_page/static/js/453.edcfb20f.chunk.js",
+    "static/media/croissant.jpg": "/bakery_landing_page/static/media/croissant.d528beac64f99371dd68.jpg",
+    "static/media/aboutimage.jpg": "/bakery_landing_page/static/media/aboutimage.4d0c5494f443f76a2ded.jpg",
+    "static/media/homeimg.jpg": "/bakery_landing_page/static/media/homeimg.6bcb3e1349e077e17812.jpg",
+    "static/media/cupcake.jpg": "/bakery_landing_page/static/media/cupcake.1195484d04dfcf285704.jpg",
+    "static/media/pudding.jpg": "/bakery_landing_page/static/media/pudding.94c790aa2e91f0496d49.jpg",
+    "static/media/donut.jpg": "/bakery_landing_page/static/media/donut.0e2cb9b62aa81e2c6289.jpg",
+    "static/media/pastry.jpg": "/bakery_landing_page/static/media/pastry.f78fdb63e78f58e5d4eb.jpg",
+    "index.html": "/bakery_landing_page/index.html",
+    "main.3ef83665.css.map": "/bakery_landing_page/static/css/main.3ef83665.css.map",
+    "main.c51f6b07.js.map": "/bakery_landing_page/static/js/main.c51f6b07.js.map",
+    "453.edcfb20f.chunk.js.map": "/bakery_landing_page/static/js/453.edcfb20f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3ef83665.css",
+    "static/js/main.c51f6b07.js"
+  ]
+}
